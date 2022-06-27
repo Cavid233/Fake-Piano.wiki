@@ -10,3 +10,7 @@ This application is used for playing piano without learning how to play it. You 
 ![piano_3](https://user-images.githubusercontent.com/59831153/175932769-599d0443-89c6-4259-8760-c8b323df43d1.png)
 ![piano_4](https://user-images.githubusercontent.com/59831153/175932779-f0099c80-63a5-4ee3-a81e-fd96b295b4ab.png)
 
+
+
+
+Note: (C) All rights reserved. Don't publish the application on Google Play or App Store.
