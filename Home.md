@@ -1,6 +1,6 @@
 Welcome to the Fake-Piano wiki!
 
-How to use?
+<h1>How to use?</h1>
 
 This application is used for playing piano without learning how to play it. You choose any songs in the list and just press any random key. It will play for you. You can show your piano skills to your family and friends :)
 
